@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 G'olibjonova Mubinabonu!
 
 <!--
 **mubinabonugolibjonova-collab/mubinabonugolibjonova-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
